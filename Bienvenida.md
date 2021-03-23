@@ -14,7 +14,7 @@ Conocer las generalidades del software estadístico R y sus principales aplicaci
 
 # Metodología del curso
 
-1. Clases teóricas/expositivas.
+1. Clases teóricas/expositivas intensivas.
 2. Talleres de metodologías para entrenamiento en competencias computacionales y razonamiento lógico.
 3. Desarrollo de líneas de código en software especializado.
 4. Análisis de casos y discusión teórica.
