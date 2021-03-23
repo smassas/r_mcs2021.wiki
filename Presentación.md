@@ -1,5 +1,4 @@
-![asd](https://www.uchile.cl/uchile/ImageServlet?idDocumento=5688&indice=0)
-
+<img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRms3keDmIxFGsO4OB24Bsnj9FCu_fH3O4Xg&usqp=CAU"  height = "230" weight = "200"> <img src = "https://www.uchile.cl/uchile/ImageServlet?idDocumento=5688&indice=0" height = "180" weight = "180"> 
 # Herramientas computacionales para análisis de datos con R
 
 ## Instalación de R y RStudio
