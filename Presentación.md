@@ -16,12 +16,12 @@ Para poder instalar R y RStudio, sigue los siguientes pasos:
 
 3. Una vez que R ha quedado correctamente instalado, descarga RStudio desde https://www.rstudio.com/products/rstudio/download/. Elige la primera opción, es decir, "RStudio Desktop Open Source License" (gratuita).
 
-<img src = "https://miro.medium.com/max/2336/1*bkf1Bm8AybynNXfL_f4z3g.gif" height = "400" width = "700" >
+<img src = "https://miro.medium.com/max/2336/1*bkf1Bm8AybynNXfL_f4z3g.gif" height = "380" width = "700" >
 
 4. Instala RStudio en tu computador, tal como lo haces con cualquier programa.
 
-<img src = "https://miro.medium.com/max/1592/1*RQoZMTx5cuGbpe-TpgvXjA.gif" height = "400" width = "580">
+<img src = "https://miro.medium.com/max/1592/1*RQoZMTx5cuGbpe-TpgvXjA.gif" height = "380" width = "700">
 
 5. Si quedó todo bien instalado, cuando abras RStudio deberías ver algo así:
 
-<img src = "https://github.com/rivaquiroga/taller-R-BCN/raw/master/imagenes/rstudio.png"  height = "400" width = "580">
+<img src = "https://github.com/rivaquiroga/taller-R-BCN/raw/master/imagenes/rstudio.png"  height = "380" width = "700">
