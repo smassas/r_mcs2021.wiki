@@ -8,20 +8,49 @@ En este curso utilizaremos R a través del IDE RStudio. ¿Qué es un IDE? IDE es
 
 Para poder instalar R y RStudio, sigue los siguientes pasos:
 
-1. Descarga R desde https://cran.r-project.org/. Debes elegir la opción que corresponda, según tu sistema operativo.
+#### 1. Descarga R desde https://cran.r-project.org/. Debes elegir la opción que corresponda, según tu sistema operativo.
 
 <img src = "https://miro.medium.com/max/2304/1*hd0_QLa2rvif_8sjCwztww.gif" height = "380" width = "700">
 
-2. Instala R en tu computador, tal como lo haces con cualquier programa.
+#### 2. Instala R en tu computador, tal como lo haces con cualquier programa.
 
-3. Una vez que R ha quedado correctamente instalado, descarga RStudio desde https://www.rstudio.com/products/rstudio/download/. Elige la primera opción, es decir, "RStudio Desktop Open Source License" (gratuita).
+#### 3. Una vez que R ha quedado correctamente instalado, descarga RStudio desde https://www.rstudio.com/products/rstudio/download/. Elige la primera opción, es decir, "RStudio Desktop Open Source License" (gratuita).
 
 <img src = "https://miro.medium.com/max/2336/1*bkf1Bm8AybynNXfL_f4z3g.gif" height = "380" width = "700" >
 
-4. Instala RStudio en tu computador, tal como lo haces con cualquier programa.
+#### 4. Instala RStudio en tu computador, tal como lo haces con cualquier programa.
 
 <img src = "https://miro.medium.com/max/1592/1*RQoZMTx5cuGbpe-TpgvXjA.gif" height = "380" width = "700">
 
-5. Si quedó todo bien instalado, cuando abras RStudio deberías ver algo así:
+#### 5. Si quedó todo bien instalado, cuando abras RStudio deberías ver algo así:
 
 <img src = "https://github.com/rivaquiroga/taller-R-BCN/raw/master/imagenes/rstudio.png"  height = "380" width = "700">
+
+
+# R Studio Cloud
+
+
+## 1. Accede a rstudio.cloud
+
+<img src = "https://github.com/rivaquiroga/taller-R-BCN/raw/master/imagenes/rstudio-cloud.png" height = "380" width = "700">
+
+## 2. Crea una cuenta
+
+Haz clic en "Sign up" e ingresa tus datos.
+
+<img src = "https://github.com/rivaquiroga/taller-R-BCN/raw/master/imagenes/sign-up.png">
+
+
+Una vez que hayas creado una cuenta, verás algo así. Este es tu espacio de trabajo.
+
+
+Para poder empezar a trabajar en RStudio Cloud necesitas crear un proyecto. Para ello, haz clic en "New Project". Puede tomar alrededor de un minuto en crear:
+
+
+
+Cuando esté listo, verás algo así:
+
+
+
+¡Listo! Ya tienes todo lo necesario para la primera sesión.
+
