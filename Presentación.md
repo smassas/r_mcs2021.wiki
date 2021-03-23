@@ -24,4 +24,4 @@ Para poder instalar R y RStudio, sigue los siguientes pasos:
 
 5. Si quedó todo bien instalado, cuando abras RStudio deberías ver algo así:
 
-<img src = "https://3.bp.blogspot.com/-dwD_rxAWFZ4/UryE3CZphSI/AAAAAAAAIDI/QHkyId7e184/s1600/CropperCapture%5B5%5D.Gif"  height = "400" width = "580">
+<img src = "https://github.com/rivaquiroga/taller-R-BCN/raw/master/imagenes/rstudio.png"  height = "400" width = "580">
