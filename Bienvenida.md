@@ -4,6 +4,10 @@ Para comenzar con nuestra primera sesión, invito a cada uno de ustedes a que pu
 
 [Haz click aquí para contestar la encuesta](https://es.surveymonkey.com/r/8LXGVBK)
 
+# Objetivo
+
+Conocer las generalidades del software estadístico R y sus principales aplicaciones en el ámbito de las Ciencias Sociales, con la finalidad de realizar operaciones de análisis de datos en el contexto de la era del Big Data.
+
 # Metodología del curso
 
 1. Clases teóricas/expositivas.
