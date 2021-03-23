@@ -1,4 +1,3 @@
-<img src = "https://i2.wp.com/arpa.uchile.cl/wp-content/uploads/2017/10/Logo-UCHILE-Horizontal-RGB.png?ssl=1" height = "170" weight = "180" hspace="20" img align="center"> 
 # Guía práctica
 
 ## Instalación de R y RStudio
