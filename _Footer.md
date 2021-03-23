@@ -1,1 +1,0 @@
-[Correo electrónico](sebastian.massa@mat.uc.cl)
