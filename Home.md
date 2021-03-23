@@ -8,13 +8,13 @@ En este curso utilizaremos R a través del IDE RStudio. ¿Qué es un IDE? IDE es
 
 Para poder instalar R y RStudio, sigue los siguientes pasos:
 
-#### 1. Descarga R desde https://cran.r-project.org/. Debes elegir la opción que corresponda, según tu sistema operativo.
-***
+> #### 1. Descarga R desde https://cran.r-project.org/. Debes elegir la opción que corresponda, según tu sistema operativo.
+> ***
 
 <img src = "https://miro.medium.com/max/2304/1*hd0_QLa2rvif_8sjCwztww.gif" height = "380" width = "700">
 
-#### 2. Instala R en tu computador, tal como lo haces con cualquier programa.
-***
+> #### 2. Instala R en tu computador, tal como lo haces con cualquier programa.
+> ***
 
 <img src = "https://miro.medium.com/max/1592/1*RQoZMTx5cuGbpe-TpgvXjA.gif" height = "380" width = "700">
 
