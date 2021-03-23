@@ -1,3 +1,5 @@
+![asd](https://www.uchile.cl/uchile/ImageServlet?idDocumento=5688&indice=0)
+
 # Herramientas computacionales para análisis de datos con R
 
 ## Instalación de R y RStudio
