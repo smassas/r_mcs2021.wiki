@@ -12,6 +12,14 @@ Para comenzar con nuestra primera sesión, invito a cada uno de ustedes a que pu
 4. Análisis de casos y discusión teórica.
 5. Talleres y laboratorios de aplicación mediante uso de bases de datos contextualizadas.
 
+# Módulos transversales
+
+>  1. Introducción a la programación en R. <br>
+>  2. Operación de base de datos en R. <br>
+>  3. Análisis, funciones y loops en R. <br>
+>  4. Visualización de datos <br>
+>  5. Interacciones de R. 
+
 # Evaluaciones
 
 Durante el transcurso de la asignatura se realizarán tres actividades parciales, las cuales tendrán una ponderación del 10% cada una. Los talleres consistirán en ejercicios prácticos basados en análisis de bases de datos, abordando la teoría y metodología de programación en lenguaje R. La evaluación final consistirá en un trabajo de presentación final, cuya ponderación será del 30%. 
