@@ -3,3 +3,19 @@
 Para comenzar con nuestra primera sesión, invito a cada uno de ustedes a que pueda contestar una breve encuesta sobre algunos ámbitos relevantes que orientarán al curso en las próximas sesiones. 
 
 [Haz click aquí para contestar la encuesta](https://es.surveymonkey.com/r/8LXGVBK)
+
+# Metodología del curso
+
+1. Clases teóricas/expositivas.
+2. Talleres de metodologías para entrenamiento en competencias computacionales y razonamiento lógico.
+3. Desarrollo de líneas de código en software especializado.
+4. Análisis de casos y discusión teórica.
+5. Talleres y laboratorios de aplicación mediante uso de bases de datos contextualizadas.
+
+# Evaluaciones
+
+Durante el transcurso de la asignatura se realizarán tres actividades parciales, las cuales tendrán una ponderación del 10% cada una. Los talleres consistirán en ejercicios prácticos basados en análisis de bases de datos, abordando la teoría y metodología de programación en lenguaje R. La evaluación final consistirá en un trabajo de presentación final, cuya ponderación será del 30%. 
+
+# Requisitos de aprobación 
+
+Para aprobar el curso, el alumno/a deberá obtener como calificación mínima 4.0 en su promedio ponderado y 75\% de asistencia mínima al programa. Se justificarán casos excepcionales con la coordinación del programa.
