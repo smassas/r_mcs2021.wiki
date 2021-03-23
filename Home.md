@@ -14,7 +14,7 @@ Para poder instalar R y RStudio, sigue los siguientes pasos:
 
 #### 2. Instala R en tu computador, tal como lo haces con cualquier programa.
 
-<img src = "https://miro.medium.com/max/1592/1*RQoZMTx5cuGbpe-TpgvXjA.gif height = "380" width = "700">
+<img src = "https://miro.medium.com/max/1592/1*RQoZMTx5cuGbpe-TpgvXjA.gif" height = "380" width = "700">
 
 #### 3. Una vez que R ha quedado correctamente instalado, descarga RStudio desde https://www.rstudio.com/products/rstudio/download/. 
 
@@ -22,7 +22,7 @@ Para poder instalar R y RStudio, sigue los siguientes pasos:
 
 #### 4. Instala RStudio en tu computador, tal como lo haces con cualquier programa.
 
-<img src = "https://miro.medium.com/max/1592/1*RQoZMTx5cuGbpe-TpgvXjA.gif" height = "380" width = "700">
+<img src = "https://i2.wp.com/ajaytech.co/wp-content/uploads/2020/02/install-r-studio.gif?resize=748%2C584&ssl=1" height = "380" width = "700" >
 
 #### 5. Si quedó todo bien instalado, cuando abras RStudio deberías ver algo así:
 
