@@ -1,3 +1,7 @@
+<img src = "https://i2.wp.com/arpa.uchile.cl/wp-content/uploads/2017/10/Logo-UCHILE-Horizontal-RGB.png?ssl=1" height = "170" weight = "180" hspace="20" img align="center"> 
+<img src = "https://www.uchile.cl/uchile/ImageServlet?idDocumento=5688&indice=0" height = "170" weight = "180" img align="center"> 
+<img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRms3keDmIxFGsO4OB24Bsnj9FCu_fH3O4Xg&usqp=CAU"  height = "220" weight = "200" img align="center" >
+
 # Encuesta
 
 Para comenzar con nuestra primera sesión, invito a cada uno de ustedes a que pueda contestar una breve encuesta sobre algunos ámbitos relevantes que orientarán al curso en las próximas sesiones. 
