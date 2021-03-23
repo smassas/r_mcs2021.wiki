@@ -1,4 +1,4 @@
-# Bienvenida 
+# Encuesta
 
 Para comenzar con nuestra primera sesión, invito a cada uno de ustedes a que pueda contestar una breve encuesta sobre algunos ámbitos relevantes que orientarán al curso en las próximas sesiones. 
 
