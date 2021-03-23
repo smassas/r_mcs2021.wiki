@@ -35,3 +35,13 @@ Durante el transcurso de la asignatura se realizarán tres actividades parciales
 # Requisitos de aprobación 
 
 Para aprobar el curso, el alumno/a deberá obtener como calificación mínima 4.0 en su promedio ponderado y 75\% de asistencia mínima al programa. Se justificarán casos excepcionales con la coordinación del programa.
+
+# Consultas
+
+En caso de querer realizar una consulta sobre alguna línea de código que usted ejecute fuera del contexto de clases, puede notificar mediante el siguiente enlace:
+
+<img src = "https://i.pinimg.com/originals/3b/63/e3/3b63e32c7c3e65dd7f82619fab4dd793.png" height = "140" width = "150"> 
+
+[Realiza tu consulta aquí](https://es.surveymonkey.com/r/MLQC7D9)
+
+
